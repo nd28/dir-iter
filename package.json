@@ -1,0 +1,26 @@
+{
+  "name": "dir-iter",
+  "version": "1.0.0",
+  "description": "Keyboard-first Bun tool to walk, inspect, and clean up directories across your filesystem.",
+  "type": "module",
+  "scripts": { "start": "bun run nm.ts" },
+  "author": "Nilesh Suthar <sutharnilesh1901@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nd28/dir-iter.git"
+  },
+  "bugs": { "url": "https://github.com/nd28/dir-iter/issues" },
+  "homepage": "https://github.com/nd28/dir-iter",
+  "keywords": [
+    "bun",
+    "filesystem",
+    "walker",
+    "cleanup",
+    "tui",
+    "keyboard",
+    "node-modules",
+    "du"
+  ],
+  "engines": { "bun": ">=1.0.0" }
+}
